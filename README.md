@@ -5,6 +5,7 @@
 
 <!-- badges: start -->
 
+[![R-CMD-check](https://github.com/annabelz/mypkg_annabel/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/annabelz/mypkg_annabel/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
 The goal of mypkg is to be a package!
